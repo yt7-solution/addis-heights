@@ -1,0 +1,6 @@
+{
+  "name": "Addis Heights Residences",
+  "description": "Contemporary Ethiopian luxury residential development featuring a bilingual Amharic-English experience, scroll-driven architectural showcase, properties, services, and viewing inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
